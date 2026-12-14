@@ -9,7 +9,7 @@ Verified snapshot (`2026-12-14`) against `nami` `main` (`contracts/`) and TypeSp
 
 - **Pinned toolchain (`contracts/package.json`):** `@typespec/{compiler,http,json-schema,openapi,openapi3}` `1.19.0`, `@typespec/versioning` `0.89.0`, TypeScript `7.1.0-beta`, Bun `>= 1.4`, targeting `.NET 11` (C# 15) and Bun.
 - **Verify rather than recall:** model training predates TypeSpec `1.13`. Check unfamiliar APIs in `contracts/node_modules/@typespec/compiler/dist/**/*.d.ts` and `contracts/typespec-api-reference.json`.
-- **Bun runtime (`2026-12-14`):** `node` is absent from local Mac agent shells. Run `bun run ...` scripts inside `contracts/`, or invoke `tsp` via `bunx --bun tsp ...` / `bun --bun node_modules/@typespec/compiler/cmd/tsp.js ...`.
+- **Bun runtime (`2026-12-14`):** `node` is absent from local Mac agent shells. Run `bun run ...` in `contracts/`, or invoke `tsp` via `bunx --bun tsp ...` / `bun --bun node_modules/@typespec/compiler/cmd/tsp.js ...`.
 
 Relative paths below are under `nami/contracts/` unless prefixed with `eng/`, `internal/`, `src/`, or `typespec/` (`ANcpLua/typespec`).
 
@@ -198,7 +198,7 @@ const target = docData?.sourceTarget && writtenOn(scalar, docData.sourceTarget) 
 
 ## Linting, suppressions, and `agent-control`
 
-`tspconfig.yaml` enables `@typespec/http/all`, `@ancplua/typespec-nami-lint/all` (15 rules across `wire`, `storage`, `hygiene`), plus `@typespec/compiler/unused-using` and `@typespec/compiler/unused-template-parameter`.
+`tspconfig.yaml` enables `@typespec/http/all`, `@ancplua/typespec-nami-lint/all` (15 rules: `wire`, `storage`, `hygiene`), plus `@typespec/compiler/unused-using` and `unused-template-parameter`.
 
 - Carrying an exception: place `#suppress "<rule>" "<cleanup-ledger id or reason>"` on the declaration. `scripts/check-suppressions.mjs` compiles with the full ruleset (discarding emitter writes) and fails on unused suppressions, missing reasons, or suppressing `suppression-reason`.
 - `contracts/agent-control/` (`features: [type-info-provider]`) exports `$provideTypeInfo` and powers `mise agent -- type-info`, `codefixes`, and `tsp-plan`.
