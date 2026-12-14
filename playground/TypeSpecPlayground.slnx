@@ -49,6 +49,7 @@
     <File Path="../BIS.md" />
     <File Path="../README.md" />
     <File Path="../package.json" />
+    <File Path="solution-check.mjs" />
     <File Path="verify-all.mjs" />
   </Folder>
 </Solution>

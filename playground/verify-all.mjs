@@ -5,6 +5,7 @@ import { fileURLToPath } from "node:url";
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 
 const steps = [
+  { name: "solution lists every playground file", cmd: ["bun", "run", "playground/solution-check.mjs"] },
   { name: "01-auto-dec-and-mts", cmd: ["bun", "run", "playground/01-auto-dec-and-mts/run.mjs"] },
   { name: "02-encoded-int64-defaults (+ .NET 11 C#)", cmd: ["bun", "run", "playground/02-encoded-int64-defaults/run.mjs"] },
   { name: "03-json-schema-nullable-and-filenames", cmd: ["bun", "run", "playground/03-json-schema-nullable-and-filenames/run.mjs"] },

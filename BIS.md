@@ -12,7 +12,7 @@ Every claim below is backed by an executable demo or live probe in `playground/`
 ## Quick Start
 
 ```sh
-# Run all 10 executable verification suites (Demos 01-07 + 12-probe matrix + strict live check + HTTP workbench smoke)
+# Run all 11 executable verification steps (solution file check + Demos 01-07 + 12-probe matrix + strict live check + HTTP workbench smoke)
 bun run verify
 
 # Build all C# (.NET 11 / C# 15) demo projects in Release (0 warnings, 0 errors)
@@ -50,7 +50,7 @@ bun run matrix
 | **Web** `playground/live/server.mjs` | `bun run play` | Zero-dep `Bun.serve` browser + HTTP live workbench (`http://127.0.0.1:4190`, presets, flag toggles, smoke-tested via `bun run play:smoke`) | TypeSpec 1.19 · C# 15 · TS 7.1 · OpenAPI 3.2 |
 | **Matrix** `playground/live/syntax-matrix.mjs` | `bun run matrix` | 12 focused probes covering all 6 experimental flags + 1.19 quirks in ~250 ms | TypeSpec 1.19 Compiler API |
 
-Rider solution: `playground/TypeSpecPlayground.slnx` has one solution folder per demo (its `.tsp`, runner and config files, plus the C# project in demos 02 and 05), `live`, and `Solution Items` for the root files. A new demo file is added there by hand; Rider's Solution view shows only what the `.slnx` lists.
+Rider solution: `playground/TypeSpecPlayground.slnx` has one solution folder per demo (its `.tsp`, runner and config files, plus the C# project in demos 02 and 05), `live`, and `Solution Items` for the root files. Rider's Solution view shows only what the `.slnx` lists, so `bun run verify` starts with `playground/solution-check.mjs`: it fails and prints the missing line when a playground file (tracked, or new and not ignored) is not listed, or a listed path is gone. Rider adds the line itself for a file created in its Solution view.
 
 ---
 
