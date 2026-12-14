@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Versioning.ReturnTypeChangedFrom.V2.csproj" />
-  <Project Path="tests/Versioning.ReturnTypeChangedFrom.V2.Tests.csproj" />
-</Solution>

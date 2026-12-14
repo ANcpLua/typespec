@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Authentication.Http.Custom.csproj" />
-  <Project Path="tests/Authentication.Http.Custom.Tests.csproj" />
-</Solution>

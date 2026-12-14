@@ -1,5 +1,0 @@
-ManagementException exception = getLroException(response.getStatus(), response.getValue());
-if (exception != null) {
-    return Mono.error(exception);
-}
-return response.getFinalResult();

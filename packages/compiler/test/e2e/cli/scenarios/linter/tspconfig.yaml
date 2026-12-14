@@ -1,5 +1,0 @@
-emit:
-  - ../with-emitter/emitter.js
-linter:
-  enable:
-    compiler/unused-using: true

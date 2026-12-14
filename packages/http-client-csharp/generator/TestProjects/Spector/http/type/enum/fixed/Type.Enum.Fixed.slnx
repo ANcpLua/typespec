@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Type.Enum.Fixed.csproj" />
-  <Project Path="tests/Type.Enum.Fixed.Tests.csproj" />
-</Solution>

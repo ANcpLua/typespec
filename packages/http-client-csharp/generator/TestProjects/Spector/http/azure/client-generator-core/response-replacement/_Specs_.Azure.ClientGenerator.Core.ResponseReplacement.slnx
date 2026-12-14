@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/_Specs_.Azure.ClientGenerator.Core.ResponseReplacement.csproj" />
-  <Project Path="tests/_Specs_.Azure.ClientGenerator.Core.ResponseReplacement.Tests.csproj" />
-</Solution>

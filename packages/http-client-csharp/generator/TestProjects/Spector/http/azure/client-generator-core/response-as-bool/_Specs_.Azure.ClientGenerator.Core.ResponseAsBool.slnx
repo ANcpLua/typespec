@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/_Specs_.Azure.ClientGenerator.Core.ResponseAsBool.csproj" />
-  <Project Path="tests/_Specs_.Azure.ClientGenerator.Core.ResponseAsBool.Tests.csproj" />
-</Solution>

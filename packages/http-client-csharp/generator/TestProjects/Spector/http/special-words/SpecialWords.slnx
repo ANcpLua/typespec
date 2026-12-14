@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/SpecialWords.csproj" />
-  <Project Path="tests/SpecialWords.Tests.csproj" />
-</Solution>

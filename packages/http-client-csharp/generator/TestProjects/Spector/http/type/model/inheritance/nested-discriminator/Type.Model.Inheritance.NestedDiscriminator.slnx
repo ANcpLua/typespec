@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Type.Model.Inheritance.NestedDiscriminator.csproj" />
-  <Project Path="tests/Type.Model.Inheritance.NestedDiscriminator.Tests.csproj" />
-</Solution>

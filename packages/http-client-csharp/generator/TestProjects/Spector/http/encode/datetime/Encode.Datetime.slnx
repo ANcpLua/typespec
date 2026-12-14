@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Encode.Datetime.csproj" />
-  <Project Path="tests/Encode.Datetime.Tests.csproj" />
-</Solution>

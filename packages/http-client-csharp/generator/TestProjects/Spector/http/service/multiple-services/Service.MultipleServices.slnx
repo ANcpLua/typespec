@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Service.MultipleServices.csproj" />
-  <Project Path="tests/Service.MultipleServices.Tests.csproj" />
-</Solution>

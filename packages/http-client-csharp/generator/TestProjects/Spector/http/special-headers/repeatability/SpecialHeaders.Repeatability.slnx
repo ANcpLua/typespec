@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/SpecialHeaders.Repeatability.csproj" />
-  <Project Path="tests/SpecialHeaders.Repeatability.Tests.csproj" />
-</Solution>

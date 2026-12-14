@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Resiliency.SrvDriven.V2.csproj" />
-  <Project Path="tests/Resiliency.SrvDriven.V2.Tests.csproj" />
-</Solution>

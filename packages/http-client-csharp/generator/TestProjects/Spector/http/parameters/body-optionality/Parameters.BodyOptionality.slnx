@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Parameters.BodyOptionality.csproj" />
-  <Project Path="tests/Parameters.BodyOptionality.Tests.csproj" />
-</Solution>

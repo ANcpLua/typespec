@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Encode.Array.csproj" />
-  <Project Path="tests/Encode.Array.Tests.csproj" />
-</Solution>

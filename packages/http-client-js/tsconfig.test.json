@@ -1,9 +1,0 @@
-{
-  "extends": "./tsconfig.json",
-  "compilerOptions": {
-    "verbatimModuleSyntax": false,
-    "outDir": "dist-test"
-  },
-  "include": ["test/e2e/**/*"],
-  "exclude": ["node_modules", "dist", "dist-test"]
-}

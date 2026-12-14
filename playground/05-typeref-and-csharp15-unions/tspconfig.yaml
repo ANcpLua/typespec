@@ -1,0 +1,5 @@
+kind: project
+features:
+  - "auto-decorators"
+  - "typeref"
+  - "union-extends"

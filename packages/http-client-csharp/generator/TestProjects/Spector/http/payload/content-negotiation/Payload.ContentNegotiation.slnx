@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Payload.ContentNegotiation.csproj" />
-  <Project Path="tests/Payload.ContentNegotiation.Tests.csproj" />
-</Solution>

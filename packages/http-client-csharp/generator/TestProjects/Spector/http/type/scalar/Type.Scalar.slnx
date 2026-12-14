@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Type.Scalar.csproj" />
-  <Project Path="tests/Type.Scalar.Tests.csproj" />
-</Solution>

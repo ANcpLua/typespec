@@ -1,0 +1,12 @@
+<Solution>
+    <Folder Name="/Docs/">
+        <File Path="../BIS.md"/>
+        <File Path="../README.md"/>
+        <File Path="live/README.md"/>
+        <File Path="../package.json"/>
+    </Folder>
+    <Folder Name="/Demos/">
+        <Project Path="02-encoded-int64-defaults/csharp/EncodedInt64Demo.csproj"/>
+        <Project Path="05-typeref-and-csharp15-unions/csharp/UnionDemo.csproj"/>
+    </Folder>
+</Solution>

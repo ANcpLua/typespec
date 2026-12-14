@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Parameters.Spread.csproj" />
-  <Project Path="tests/Parameters.Spread.Tests.csproj" />
-</Solution>

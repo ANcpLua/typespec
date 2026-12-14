@@ -254,3 +254,12 @@ packages/http-client-python/tests/.wheels/
 
 # agents
 .claude/settings.local.json
+
+# Playground outputs
+.idea/
+bin/
+obj/
+playground/*/out/
+playground/*/tsp-output/
+playground/*/csharp/bin/
+playground/*/csharp/obj/

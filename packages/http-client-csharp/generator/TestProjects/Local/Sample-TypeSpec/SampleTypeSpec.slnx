@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/SampleTypeSpec.csproj" />
-  <Project Path="tests/SampleTypeSpec.Tests.csproj" />
-</Solution>

@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Server.Versions.Versioned.csproj" />
-  <Project Path="tests/Server.Versions.Versioned.Tests.csproj" />
-</Solution>

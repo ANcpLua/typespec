@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Type.Dictionary.csproj" />
-  <Project Path="tests/Type.Dictionary.Tests.csproj" />
-</Solution>

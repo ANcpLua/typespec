@@ -1,0 +1,5 @@
+kind: project
+features:
+  - type-info-provider
+  - function-declarations
+  - declaration-expressions

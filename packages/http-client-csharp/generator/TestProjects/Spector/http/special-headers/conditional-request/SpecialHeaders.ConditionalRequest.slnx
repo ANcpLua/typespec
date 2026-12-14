@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/SpecialHeaders.ConditionalRequest.csproj" />
-  <Project Path="tests/SpecialHeaders.ConditionalRequest.Tests.csproj" />
-</Solution>

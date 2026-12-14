@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Authentication.Union.csproj" />
-  <Project Path="tests/Authentication.Union.Tests.csproj" />
-</Solution>

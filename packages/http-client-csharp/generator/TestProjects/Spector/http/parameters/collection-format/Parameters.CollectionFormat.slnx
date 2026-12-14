@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Parameters.CollectionFormat.csproj" />
-  <Project Path="tests/Parameters.CollectionFormat.Tests.csproj" />
-</Solution>

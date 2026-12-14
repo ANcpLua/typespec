@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Payload.Xml.csproj" />
-  <Project Path="tests/Payload.Xml.Tests.csproj" />
-</Solution>

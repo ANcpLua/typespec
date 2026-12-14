@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Versioning.MadeOptional.V2.csproj" />
-  <Project Path="tests/Versioning.MadeOptional.V2.Tests.csproj" />
-</Solution>

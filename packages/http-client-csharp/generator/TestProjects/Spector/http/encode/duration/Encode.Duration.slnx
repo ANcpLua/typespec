@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Encode.Duration.csproj" />
-  <Project Path="tests/Encode.Duration.Tests.csproj" />
-</Solution>

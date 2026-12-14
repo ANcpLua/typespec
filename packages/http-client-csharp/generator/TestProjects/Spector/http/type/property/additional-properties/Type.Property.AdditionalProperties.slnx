@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Type.Property.AdditionalProperties.csproj" />
-  <Project Path="tests/Type.Property.AdditionalProperties.Tests.csproj" />
-</Solution>

@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Encode.Numeric.csproj" />
-  <Project Path="tests/Encode.Numeric.Tests.csproj" />
-</Solution>

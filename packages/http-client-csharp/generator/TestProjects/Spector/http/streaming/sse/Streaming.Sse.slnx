@@ -1,4 +1,0 @@
-<Solution>
-  <Project Path="src/Streaming.Sse.csproj" />
-  <Project Path="tests/Streaming.Sse.Tests.csproj" />
-</Solution>
