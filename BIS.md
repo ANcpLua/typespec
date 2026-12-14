@@ -50,7 +50,7 @@ bun run matrix
 | **Web** `playground/live/server.mjs` | `bun run play` | Zero-dep `Bun.serve` browser + HTTP live workbench (`http://127.0.0.1:4190`, presets, flag toggles, smoke-tested via `bun run play:smoke`) | TypeSpec 1.19 · C# 15 · TS 7.1 · OpenAPI 3.2 |
 | **Matrix** `playground/live/syntax-matrix.mjs` | `bun run matrix` | 12 focused probes covering all 6 experimental flags + 1.19 quirks in ~250 ms | TypeSpec 1.19 Compiler API |
 
-Rider solution indexing both C# projects + docs: `playground/TypeSpecPlayground.slnx`.
+Rider solution: `playground/TypeSpecPlayground.slnx` has one solution folder per demo (its `.tsp`, runner and config files, plus the C# project in demos 02 and 05), `live`, and `Solution Items` for the root files. A new demo file is added there by hand; Rider's Solution view shows only what the `.slnx` lists.
 
 ---
 

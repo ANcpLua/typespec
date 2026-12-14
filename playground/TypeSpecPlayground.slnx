@@ -1,12 +1,54 @@
 <Solution>
-    <Folder Name="/Docs/">
-        <File Path="../BIS.md"/>
-        <File Path="../README.md"/>
-        <File Path="live/README.md"/>
-        <File Path="../package.json"/>
-    </Folder>
-    <Folder Name="/Demos/">
-        <Project Path="02-encoded-int64-defaults/csharp/EncodedInt64Demo.csproj"/>
-        <Project Path="05-typeref-and-csharp15-unions/csharp/UnionDemo.csproj"/>
-    </Folder>
+  <Folder Name="/01-auto-dec-and-mts/">
+    <File Path="01-auto-dec-and-mts/main.tsp" />
+    <File Path="01-auto-dec-and-mts/probe.mts" />
+    <File Path="01-auto-dec-and-mts/run.mjs" />
+    <File Path="01-auto-dec-and-mts/tspconfig.yaml" />
+  </Folder>
+  <Folder Name="/02-encoded-int64-defaults/">
+    <File Path="02-encoded-int64-defaults/main.tsp" />
+    <File Path="02-encoded-int64-defaults/run.mjs" />
+    <File Path="02-encoded-int64-defaults/tspconfig.yaml" />
+    <Project Path="02-encoded-int64-defaults/csharp/EncodedInt64Demo.csproj" />
+  </Folder>
+  <Folder Name="/03-json-schema-nullable-and-filenames/">
+    <File Path="03-json-schema-nullable-and-filenames/main.tsp" />
+    <File Path="03-json-schema-nullable-and-filenames/run.mjs" />
+    <File Path="03-json-schema-nullable-and-filenames/tspconfig.yaml" />
+  </Folder>
+  <Folder Name="/04-doc-sourcetarget-lint/">
+    <File Path="04-doc-sourcetarget-lint/main.tsp" />
+    <File Path="04-doc-sourcetarget-lint/run.mjs" />
+  </Folder>
+  <Folder Name="/05-typeref-and-csharp15-unions/">
+    <File Path="05-typeref-and-csharp15-unions/main.tsp" />
+    <File Path="05-typeref-and-csharp15-unions/run.mjs" />
+    <File Path="05-typeref-and-csharp15-unions/ts/generated-unions.ts" />
+    <File Path="05-typeref-and-csharp15-unions/tspconfig.yaml" />
+    <Project Path="05-typeref-and-csharp15-unions/csharp/UnionDemo.csproj" />
+  </Folder>
+  <Folder Name="/06-emitter-traps-guardrails/">
+    <File Path="06-emitter-traps-guardrails/main.tsp" />
+    <File Path="06-emitter-traps-guardrails/run.mjs" />
+  </Folder>
+  <Folder Name="/07-advanced-119-features/">
+    <File Path="07-advanced-119-features/ext.mts" />
+    <File Path="07-advanced-119-features/main.tsp" />
+    <File Path="07-advanced-119-features/run.mjs" />
+    <File Path="07-advanced-119-features/tspconfig.yaml" />
+  </Folder>
+  <Folder Name="/live/">
+    <File Path="live/README.md" />
+    <File Path="live/check.mjs" />
+    <File Path="live/scratch.tsp" />
+    <File Path="live/server.mjs" />
+    <File Path="live/syntax-matrix.mjs" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="../.editorconfig" />
+    <File Path="../BIS.md" />
+    <File Path="../README.md" />
+    <File Path="../package.json" />
+    <File Path="verify-all.mjs" />
+  </Folder>
 </Solution>
